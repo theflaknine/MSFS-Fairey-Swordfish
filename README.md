@@ -1,6 +1,6 @@
 # Fairey Swordfish Mk II for Microsoft Flight Simulator 2024
 
-A freeware Fairey Swordfish Mk II, the "Stringbag", with all three cockpits and a simulated Bristol Pegasus engine.
+A freeware Fairey Swordfish Mk II, the "Stringbag", with a detailed cockpit and a simulated Bristol Pegasus engine.
 
 > **Developed with AI tools.** The model, textures, sounds and code of this aircraft were made with Claude, an AI, under the direction of a person who chose the references, made the decisions, tested it in the simulator and asked for corrections. How it was done is shown in the illustrated [development guide](https://claude.ai/artifact/SSFRestauT6DGY4XwircQH).
 
@@ -10,7 +10,7 @@ The model is mostly based on LS326 as preserved today. Details that could not be
 
 ## What is included
 
-- Pilot's, observer's and gunner's cockpits
+- Flown from the pilot's cockpit, with the observer's and gunner's positions modelled behind it
 - A Pegasus that has to be primed, turned over by hand and started with the inertia starter, as the real one is. A Quick start is provided as an alternative
 - Folding wings, arrestor hook, drooping ailerons and a torpedo
 - A working fuel system with main tank, gravity tank and hand pump
