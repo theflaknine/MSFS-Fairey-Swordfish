@@ -65,6 +65,12 @@ Look at [Known issues](KNOWN-ISSUES.md), then [open an issue](https://github.com
 - whether it still happens when no other add-ons are installed
 - a screenshot, if the fault can be seen
 
+## Do you know the Swordfish?
+
+**Expert help is very much wanted.** This aircraft was built from various online sources, and nothing can beat the knowledge of those who have flown, maintained, restored or studied the real one.
+
+If an inaccuracy is spotted, however small, please [open an issue](https://github.com/theflaknine/MSFS-Fairey-Swordfish/issues) and say what is wrong and how it should be. It may be anything: a shape, a marking, a control, a sound, a procedure or the way it flies. A photo or a page from a manual is a great help, but is not required.
+
 ## Liveries: please wait for version 1.0
 
 Liveries are allowed, but are not recommended yet. The model and its texture layout (UV maps) will almost certainly be changed before version 1.0, and a livery made today would then no longer fit.
