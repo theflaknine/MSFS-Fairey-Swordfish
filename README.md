@@ -75,13 +75,13 @@ If an inaccuracy is spotted, however small, please [open an issue](https://githu
 
 Liveries are allowed, but are not recommended yet. The model and its texture layout (UV maps) will almost certainly be changed before version 1.0, and a livery made today would then no longer fit.
 
-## Support, entirely optional
+## Future aircraft
 
-The Swordfish is free, and stays free. Nothing is held back for those who donate.
+The Swordfish is free, and stays free. No donation is asked for it, and its updates do not depend on any.
 
-If it is enjoyed, and more aircraft like it are wanted, a contribution towards the cost of the development tools is very welcome: [buymeacoffee.com/flaknine](https://buymeacoffee.com/flaknine). It helps to finish the Swordfish and to get the next project off the ground, tentatively a Bristol Beaufighter.
+More aircraft of this kind are hoped for, next tentatively a Bristol Beaufighter. Anyone who would like to see them happen can help to get them off the ground, entirely optionally: [buymeacoffee.com/flaknine](https://buymeacoffee.com/flaknine).
 
-Why tools cost money: with AI tools such as Claude, the pace of development is incredible, but so is the rate at which tokens are burned. To continue at this pace, a higher subscription will be needed, such as Claude Max at about £90 a month.
+Contributions go towards the development tools for those future aircraft. With AI tools such as Claude, the pace of development is incredible, but so is the rate at which tokens are burned. To continue at this pace, a higher subscription will be needed, such as Claude Max at about £90 a month.
 
 **Please support the professional developers too.** Flight Simulator has a talented community of them, and their work deserves to be bought. This project is not meant to take sales away from anyone. The aircraft chosen here are somewhat niche, and would probably never see the light of day as commercial products. The aim is to do them justice all the same.
 
