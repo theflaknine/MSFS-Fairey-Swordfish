@@ -1,0 +1,82 @@
+# Fairey Swordfish Mk II for Microsoft Flight Simulator 2024
+
+A freeware Fairey Swordfish Mk II, the "Stringbag", with all three cockpits and a simulated Bristol Pegasus engine.
+
+The model is mostly based on LS326 as preserved today. Details that could not be confirmed from LS326 were taken from other surviving Swordfish: W5856, NF370 and C-GEVS.
+
+**This is an alpha.** The aircraft can be flown, but is not finished. [Known issues](KNOWN-ISSUES.md) should be read before a fault is reported.
+
+## What is included
+
+- Pilot's, observer's and gunner's cockpits
+- A Pegasus that has to be primed, turned over by hand and started with the inertia starter, as the real one is. A Quick start is provided as an alternative
+- Folding wings, arrestor hook, drooping ailerons and a torpedo
+- A working fuel system with main tank, gravity tank and hand pump
+- Crew and ground crew
+- An app for the simulator's tablet: engine page with a guide to starting, ground crew page and options
+- A full checklist in the simulator
+
+## Install
+
+1. Download the zip file from [Releases](https://github.com/theflaknine/MSFS-Fairey-Swordfish/releases).
+2. Close the simulator.
+3. Unzip the file, and put the folder `flaknine-aircraft-swordfish` into your Community folder:
+   - **Microsoft Store:** `%LOCALAPPDATA%\Packages\Microsoft.Limitless_8wekyb3d8bbwe\LocalCache\Packages\Community`
+   - **Steam:** `%APPDATA%\Microsoft Flight Simulator 2024\Packages\Community`
+   - **If the simulator's packages were installed in a folder of your own:** the `Community` folder inside it
+4. Start the simulator and choose **Fairey Swordfish Mk II**.
+
+About 2.5 GB is needed when unzipped. Only Flight Simulator 2024 on PC is supported, not Flight Simulator 2020.
+
+**To update:** delete the old folder first, then put in the new one. **To remove it:** delete the folder.
+
+## Starting the engine
+
+**The easy way:** open the tablet, choose the app **Swordfish**, and switch on **Quick start**.
+
+**The proper way:** each step is shown on the **Engine** page of the same app. In short, for a cold engine:
+
+1. Battery on, both magnetos off, fuel cock to Main only.
+2. Pump the primer. The tablet counts the strokes.
+3. Press **Turn propeller** on the tablet: the crew pull nine blades round.
+4. Mixture to Altitude (about 70% of the lever), throttle open 10 to 15%.
+5. Both booster masters on, both magnetos on.
+6. Press **Crank starter** on the tablet and wait about 20 seconds.
+7. Without delay, press the white booster bar, then pull the starter ring and hold it until the engine runs.
+
+Afterwards, let it warm up at 1,100 rpm until the oil is at 15 °C and the cylinder heads are at 100 °C.
+
+## Flying it
+
+| | |
+|---|---|
+| Lift off | about 60 kt |
+| Climb | 70 kt, no more than 2,200 rpm |
+| Cruise | about 1,900 rpm |
+
+Before take-off, set the mixture to Rich and the fuel cock to Normal. All the other figures are in the checklist.
+
+## Found a fault?
+
+Look at [Known issues](KNOWN-ISSUES.md), then [open an issue](https://github.com/theflaknine/MSFS-Fairey-Swordfish/issues). The following details are needed:
+
+- what was done, what was expected and what happened
+- the version of the Swordfish, and of the simulator
+- whether it still happens when no other add-ons are installed
+- a screenshot, if the fault can be seen
+
+## Liveries: please wait for version 1.0
+
+Liveries are allowed, but are not recommended yet. The model and its texture layout (UV maps) will almost certainly be changed before version 1.0, and a livery made today would then no longer fit.
+
+## Support, entirely optional
+
+The Swordfish is free, and stays free. Nothing is held back for those who donate.
+
+If it is enjoyed, and more aircraft like it are wanted, a contribution towards the cost of the development tools is very welcome: [buymeacoffee.com/flaknine](https://buymeacoffee.com/flaknine). It helps to finish the Swordfish and to get the next project off the ground, tentatively a Bristol Beaufighter.
+
+**Please support the professional developers too.** Flight Simulator has a talented community of them, and their work deserves to be bought. This project is not meant to take sales away from anyone. The aircraft chosen here are somewhat niche, and would probably never see the light of day as commercial products. The aim is to do them justice all the same.
+
+## Terms and credits
+
+Free to use, not to be sold. See [Licence](LICENSE.md) and [Credits](CREDITS.md).
