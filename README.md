@@ -81,6 +81,8 @@ The Swordfish is free, and stays free. Nothing is held back for those who donate
 
 If it is enjoyed, and more aircraft like it are wanted, a contribution towards the cost of the development tools is very welcome: [buymeacoffee.com/flaknine](https://buymeacoffee.com/flaknine). It helps to finish the Swordfish and to get the next project off the ground, tentatively a Bristol Beaufighter.
 
+Why tools cost money: with AI tools such as Claude, the pace of development is incredible, but so is the rate at which tokens are burned. To continue at this pace, a higher subscription will be needed, such as Claude Max at about £90 a month.
+
 **Please support the professional developers too.** Flight Simulator has a talented community of them, and their work deserves to be bought. This project is not meant to take sales away from anyone. The aircraft chosen here are somewhat niche, and would probably never see the light of day as commercial products. The aim is to do them justice all the same.
 
 ## Terms and credits
