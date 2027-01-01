@@ -42,6 +42,7 @@ Not right yet:
 ## Textures
 
 - Painting is not finished. Colours, wear, dirt and fine surface detail will still change
+- **Stencils and markings:** various small ones around the airframe are still missing
 
 ## Multiplayer
 
@@ -49,7 +50,9 @@ Not right yet:
 
 ## Liveries
 
-Please wait for version 1.0. The texture layout will almost certainly change before then, and a livery made today would no longer fit.
+Only one livery is included for now. More are planned with the aircraft itself.
+
+**Making a livery?** Please wait for version 1.0. The texture layout will almost certainly change before then, and a livery made today would no longer fit.
 
 ## Before a fault is reported
 
