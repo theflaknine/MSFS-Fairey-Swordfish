@@ -79,13 +79,13 @@ Liveries are allowed, but are not recommended yet. The model and its texture lay
 
 ## Future aircraft
 
-The Swordfish is free, and stays free. No donation is asked for it, and its updates do not depend on any.
+The Swordfish is free, and stays free. I'm not asking for donations for it, and its updates don't depend on any.
 
-This is a hobby, much enjoyed and entirely self-funded. More aircraft of this kind are hoped for, next tentatively a Bristol Beaufighter, but the costs may not be sustainable out of one pocket. With AI tools such as Claude, the pace of development is incredible, but so is the rate at which tokens are burned. To continue at this pace, a higher subscription will be needed, such as Claude Max at about £90 a month.
+This is a hobby that I really enjoy, and I fund it myself. I'd love to make more aircraft like this, next tentatively a Bristol Beaufighter, but I may not be able to sustain the costs on my own. With AI tools such as Claude, the pace of development is incredible, but so is the rate at which I burn through tokens. To continue at this pace I'll need a higher subscription, such as Claude Max at about £90 a month.
 
-Anyone who would like to see those future aircraft happen can help with the cost of the development tools, entirely optionally: [buymeacoffee.com/flaknine](https://buymeacoffee.com/flaknine).
+If you'd like to see those future aircraft happen, you can help with the cost of the development tools. It's entirely optional: [buymeacoffee.com/flaknine](https://buymeacoffee.com/flaknine).
 
-**Please support the professional developers too.** Flight Simulator has a talented community of them, and their work deserves to be bought. Aircraft developed with AI can be very impressive, but nothing can beat the hand-crafted labour of love that comes from the top commercial developers. This project is not meant to take sales away from anyone. The aircraft chosen here are somewhat niche, and would probably never see the light of day as commercial products. The aim is to do them justice all the same.
+**Please support the professional developers too.** Flight Simulator has a talented community of them, and their work deserves to be bought. Aircraft developed with AI can be very impressive, but nothing can beat the hand-crafted labour of love that we see from our top commercial developers. I don't want to take sales away from them. I'll keep choosing somewhat niche aircraft that would probably never see the light of day as commercial products, but I absolutely want to do them justice.
 
 ## Terms and credits
 
