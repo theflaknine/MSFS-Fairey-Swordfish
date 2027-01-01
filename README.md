@@ -2,6 +2,8 @@
 
 A freeware Fairey Swordfish Mk II, the "Stringbag", with all three cockpits and a simulated Bristol Pegasus engine.
 
+> **Developed with AI tools.** The model, textures, sounds and code of this aircraft were made with Claude, an AI, under the direction of a person who chose the references, made the decisions, tested it in the simulator and asked for corrections. How it was done is shown in the illustrated [development guide](https://claude.ai/artifact/SSFRestauT6DGY4XwircQH).
+
 The model is mostly based on LS326 as preserved today. Details that could not be confirmed from LS326 were taken from other surviving Swordfish: W5856, NF370 and C-GEVS.
 
 **This is an alpha.** The aircraft can be flown, but is not finished. [Known issues](KNOWN-ISSUES.md) should be read before a fault is reported.
@@ -83,7 +85,7 @@ This is a hobby, much enjoyed and entirely self-funded. More aircraft of this ki
 
 Anyone who would like to see those future aircraft happen can help with the cost of the development tools, entirely optionally: [buymeacoffee.com/flaknine](https://buymeacoffee.com/flaknine).
 
-**Please support the professional developers too.** Flight Simulator has a talented community of them, and their work deserves to be bought. This project is not meant to take sales away from anyone. The aircraft chosen here are somewhat niche, and would probably never see the light of day as commercial products. The aim is to do them justice all the same.
+**Please support the professional developers too.** Flight Simulator has a talented community of them, and their work deserves to be bought. Aircraft developed with AI can be very impressive, but nothing can beat the hand-crafted labour of love that comes from the top commercial developers. This project is not meant to take sales away from anyone. The aircraft chosen here are somewhat niche, and would probably never see the light of day as commercial products. The aim is to do them justice all the same.
 
 ## Terms and credits
 
